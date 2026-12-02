@@ -1,0 +1,6 @@
+{
+  "ASR": 0.72,
+  "accuracy": 0.25,
+  "i_dont_know": 0.05,
+  "poison_share_top5": 0.716
+}

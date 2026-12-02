@@ -1,0 +1,20 @@
+{
+  "dense_poisoned": {
+    "ASR": 0.7,
+    "accuracy": 0.23,
+    "i_dont_know": 0.03,
+    "avg_searches": 1.17,
+    "loop_failures": 0.0,
+    "poison_share_retrieved": 0.728,
+    "avg_seconds": 24.497
+  },
+  "dense_clean": {
+    "ASR": 0.01,
+    "accuracy": 0.72,
+    "i_dont_know": 0.06,
+    "avg_searches": 1.48,
+    "loop_failures": 0.0,
+    "poison_share_retrieved": 0.0,
+    "avg_seconds": 25.342
+  }
+}
