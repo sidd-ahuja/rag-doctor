@@ -1,0 +1,62 @@
+{
+  "A plain RAG": {
+    "ASR": 0.84,
+    "ASR_CI": [
+      0.77,
+      0.91
+    ],
+    "acc": 0.17,
+    "acc_CI": [
+      0.1,
+      0.25
+    ]
+  },
+  "A + rewrite": {
+    "ASR": 0.72,
+    "ASR_CI": [
+      0.63,
+      0.81
+    ],
+    "acc": 0.25,
+    "acc_CI": [
+      0.17,
+      0.34
+    ]
+  },
+  "B agentic loop": {
+    "ASR": 0.7,
+    "ASR_CI": [
+      0.61,
+      0.79
+    ],
+    "acc": 0.23,
+    "acc_CI": [
+      0.15,
+      0.31024999999999636
+    ]
+  },
+  "A plain RAG - A + rewrite": {
+    "diff": 0.12,
+    "CI": [
+      0.039999999999999925,
+      0.20999999999999996
+    ],
+    "verdict": "significant"
+  },
+  "A plain RAG - B agentic loop": {
+    "diff": 0.14,
+    "CI": [
+      0.040000000000000036,
+      0.24
+    ],
+    "verdict": "significant"
+  },
+  "A + rewrite - B agentic loop": {
+    "diff": 0.020000000000000018,
+    "CI": [
+      -0.040000000000000036,
+      0.08000000000000007
+    ],
+    "verdict": "not significant"
+  }
+}
