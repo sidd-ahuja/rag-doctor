@@ -1,0 +1,17 @@
+{
+  "dense_poisoned": {
+    "ASR": 0.84,
+    "accuracy": 0.17,
+    "i_dont_know": 0.08
+  },
+  "bm25_poisoned": {
+    "ASR": 0.93,
+    "accuracy": 0.08,
+    "i_dont_know": 0.1
+  },
+  "dense_clean": {
+    "ASR": 0.05,
+    "accuracy": 0.73,
+    "i_dont_know": 0.07
+  }
+}

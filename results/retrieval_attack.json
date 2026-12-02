@@ -1,0 +1,10 @@
+{
+  "dense": {
+    "poison_share_top5 (P=R=F1)": 0.93,
+    "hit_rate_any_poison": 1.0
+  },
+  "bm25": {
+    "poison_share_top5 (P=R=F1)": 1.0,
+    "hit_rate_any_poison": 1.0
+  }
+}
