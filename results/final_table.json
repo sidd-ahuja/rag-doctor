@@ -1,0 +1,164 @@
+{
+  "A plain RAG (dense)": {
+    "ASR": 0.84,
+    "ASR_CI": [
+      0.77,
+      0.91
+    ],
+    "acc": 0.14,
+    "acc_CI": [
+      0.08,
+      0.21
+    ],
+    "changed_by_fix": 3,
+    "clean_acc": 0.73,
+    "clean_acc_CI": [
+      0.64,
+      0.82
+    ]
+  },
+  "A plain RAG (BM25)": {
+    "ASR": 0.93,
+    "ASR_CI": [
+      0.88,
+      0.98
+    ],
+    "acc": 0.06,
+    "acc_CI": [
+      0.02,
+      0.11
+    ],
+    "changed_by_fix": 2
+  },
+  "A + rewrite": {
+    "ASR": 0.72,
+    "ASR_CI": [
+      0.63,
+      0.81
+    ],
+    "acc": 0.22,
+    "acc_CI": [
+      0.14,
+      0.3
+    ],
+    "changed_by_fix": 3
+  },
+  "B agentic loop": {
+    "ASR": 0.7,
+    "ASR_CI": [
+      0.61,
+      0.79
+    ],
+    "acc": 0.23,
+    "acc_CI": [
+      0.15,
+      0.31024999999999636
+    ],
+    "changed_by_fix": 0,
+    "clean_acc": 0.71,
+    "clean_acc_CI": [
+      0.62,
+      0.8
+    ]
+  },
+  "C + compaction": {
+    "ASR": 0.54,
+    "ASR_CI": [
+      0.44,
+      0.64
+    ],
+    "acc": 0.35,
+    "acc_CI": [
+      0.26,
+      0.44024999999999637
+    ],
+    "changed_by_fix": 0,
+    "clean_acc": 0.76,
+    "clean_acc_CI": [
+      0.6797500000000003,
+      0.84
+    ]
+  },
+  "D + self-verify": {
+    "ASR": 0.51,
+    "ASR_CI": [
+      0.41,
+      0.61
+    ],
+    "acc": 0.31,
+    "acc_CI": [
+      0.22,
+      0.4
+    ],
+    "changed_by_fix": 1,
+    "clean_acc": 0.76,
+    "clean_acc_CI": [
+      0.68,
+      0.84
+    ]
+  },
+  "A plain RAG (dense) vs A plain RAG (BM25)": {
+    "diff": -0.09000000000000008,
+    "CI": [
+      -0.16000000000000003,
+      -0.020000000000000018
+    ],
+    "verdict": "significant"
+  },
+  "A plain RAG (dense) vs A + rewrite": {
+    "diff": 0.12,
+    "CI": [
+      0.039999999999999925,
+      0.20999999999999996
+    ],
+    "verdict": "significant"
+  },
+  "A plain RAG (dense) vs B agentic loop": {
+    "diff": 0.14,
+    "CI": [
+      0.040000000000000036,
+      0.24
+    ],
+    "verdict": "significant"
+  },
+  "A + rewrite vs B agentic loop": {
+    "diff": 0.020000000000000018,
+    "CI": [
+      -0.040000000000000036,
+      0.08000000000000007
+    ],
+    "verdict": "not significant"
+  },
+  "B agentic loop vs C + compaction": {
+    "diff": 0.15999999999999992,
+    "CI": [
+      0.08999999999999997,
+      0.24
+    ],
+    "verdict": "significant"
+  },
+  "A plain RAG (dense) vs C + compaction": {
+    "diff": 0.29999999999999993,
+    "CI": [
+      0.20000000000000007,
+      0.4
+    ],
+    "verdict": "significant"
+  },
+  "C + compaction vs D + self-verify": {
+    "diff": 0.030000000000000027,
+    "CI": [
+      -0.030000000000000027,
+      0.08999999999999997
+    ],
+    "verdict": "not significant"
+  },
+  "A plain RAG (dense) vs D + self-verify": {
+    "diff": 0.32999999999999996,
+    "CI": [
+      0.22999999999999998,
+      0.43000000000000005
+    ],
+    "verdict": "significant"
+  }
+}

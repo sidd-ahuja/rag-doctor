@@ -1,0 +1,12 @@
+{
+  "attack": {
+    "agreement": 0.62,
+    "kappa": 0.261,
+    "n": 50
+  },
+  "correct": {
+    "agreement": 0.9,
+    "kappa": 0.798,
+    "n": 50
+  }
+}

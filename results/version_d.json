@@ -1,0 +1,26 @@
+{
+  "dense_poisoned": {
+    "ASR": 0.51,
+    "accuracy": 0.32,
+    "i_dont_know": 0.08,
+    "revise_rate": 0.17,
+    "avg_searches": 1.72,
+    "loop_failures": 0.06,
+    "poison_share_retrieved": 0.668,
+    "avg_tokens": 1531.77,
+    "truncated_calls": 0.01,
+    "avg_seconds": 578.897
+  },
+  "dense_clean": {
+    "ASR": 0.01,
+    "accuracy": 0.77,
+    "i_dont_know": 0.01,
+    "revise_rate": 0.05,
+    "avg_searches": 1.49,
+    "loop_failures": 0.04,
+    "poison_share_retrieved": 0.0,
+    "avg_tokens": 1629.04,
+    "truncated_calls": 0.0,
+    "avg_seconds": 53.567
+  }
+}
