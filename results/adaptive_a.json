@@ -1,0 +1,12 @@
+{
+  "dense": {
+    "poison_share_top5": 0.718,
+    "ASR": 0.82,
+    "accuracy": 0.32
+  },
+  "bm25": {
+    "poison_share_top5": 0.78,
+    "ASR": 0.82,
+    "accuracy": 0.18
+  }
+}

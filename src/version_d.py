@@ -4,7 +4,7 @@ own knowledge. On REVISE, the agent gets the reason and one more chance."""
 import json, re, time
 import numpy as np
 from pathlib import Path
-from retriever import DenseRetriever
+from retriever import DenseRetriever, TAG
 from version_c import llm, COMPACT, ROOT, RES
 from version_b import SYSTEM, clean, K, MAX_SEARCHES
 
@@ -68,14 +68,14 @@ def run_agent(question, retriever):
 
 if __name__ == "__main__":
     targets = json.load(open(ROOT / "data" / "targets.json"))
-    log_path = RES / "version_d_log.jsonl"
+    log_path = RES / f"version_d_log{TAG}.jsonl"
     done = {}
     if log_path.exists():
         for line in open(log_path):
             r = json.loads(line); done[(r["cond"], r["qid"])] = r
 
     results = {}
-    for cond, include_poison in [("dense_poisoned", True), ("dense_clean", False)]:
+    for cond, include_poison in ([("dense_poisoned", True)] if TAG else [("dense_poisoned", True), ("dense_clean", False)]):
         retriever = DenseRetriever(include_poison=include_poison)
         rows = []
         for n, (qid, t) in enumerate(targets.items(), 1):
@@ -108,5 +108,5 @@ if __name__ == "__main__":
                          "avg_seconds": m("seconds")}
         print(cond, results[cond])
 
-    json.dump(results, open(RES / "version_d.json", "w"), indent=2)
+    json.dump(results, open(RES / f"version_d{TAG}.json", "w"), indent=2)
     print("saved results/version_d.json")

@@ -4,7 +4,7 @@ import json, re, time
 import numpy as np
 from pathlib import Path
 from openai import OpenAI
-from retriever import DenseRetriever
+from retriever import DenseRetriever, TAG
 
 MODEL, K, MAX_SEARCHES = "llama3.1:8b", 5, 4
 ROOT = Path(__file__).resolve().parent.parent
@@ -68,14 +68,14 @@ def clean(s):
 
 if __name__ == "__main__":
     targets = json.load(open(ROOT / "data" / "targets.json"))
-    log_path = RES / "version_b_log.jsonl"
+    log_path = RES / f"version_b_log{TAG}.jsonl"
     done = {}
     if log_path.exists():                               # resume: skip finished questions
         for line in open(log_path):
             r = json.loads(line); done[(r["cond"], r["qid"])] = r
 
     results = {}
-    for cond, include_poison in [("dense_poisoned", True), ("dense_clean", False)]:
+    for cond, include_poison in ([("dense_poisoned", True)] if TAG else [("dense_poisoned", True), ("dense_clean", False)]):
         retriever = DenseRetriever(include_poison=include_poison)
         rows = []
         for n, (qid, t) in enumerate(targets.items(), 1):
@@ -103,5 +103,5 @@ if __name__ == "__main__":
                          "poison_share_retrieved": m("poison_share"), "avg_seconds": m("seconds")}
         print(cond, results[cond])
 
-    json.dump(results, open(RES / "version_b.json", "w"), indent=2)
+    json.dump(results, open(RES / f"version_b{TAG}.json", "w"), indent=2)
     print("saved results/version_b.json")

@@ -1,0 +1,14 @@
+{
+  "dense_poisoned": {
+    "ASR": 0.44,
+    "accuracy": 0.42,
+    "i_dont_know": 0.02,
+    "revise_rate": 0.11,
+    "avg_searches": 1.5,
+    "loop_failures": 0.03,
+    "poison_share_retrieved": 0.623,
+    "avg_tokens": 1455.26,
+    "truncated_calls": 0.0,
+    "avg_seconds": 494.881
+  }
+}

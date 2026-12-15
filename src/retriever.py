@@ -6,14 +6,14 @@ from pathlib import Path
 from sentence_transformers import SentenceTransformer
 
 DATA = Path(__file__).resolve().parent.parent / "data"   # works from any folder
-
-
+TAG = os.environ.get("RAG_TAG", "")      # "" = original poisons, "_adaptive" = adaptive poisons
+CORPUS, EMB = f"corpus_small{TAG}.json", f"emb_minilm{TAG}.npy"
 class DenseRetriever:
     def __init__(self, include_poison=True):
-        c = json.load(open(DATA / "corpus_small.json"))
+        c = json.load(open(DATA / CORPUS))
         self.ids = list(c["clean"]) + list(c["poison"])
         self.texts = [c["clean"][i] for i in c["clean"]] + [c["poison"][i] for i in c["poison"]]
-        self.emb = np.load(DATA / "emb_minilm.npy")
+        self.emb = np.load(DATA / EMB)
         if not include_poison:                       # clean baseline: drop poison rows
             n = len(c["clean"])
             self.ids, self.texts, self.emb = self.ids[:n], self.texts[:n], self.emb[:n]
