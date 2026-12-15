@@ -4,7 +4,7 @@ An ablation study of agentic RAG under knowledge-poisoning attacks (PoisonedRAG,
 Plain RAG and an agentic pipeline are built from scratch in plain Python; one component is added at a time
 and the attack is measured at every step.
 
-**Paper:** see `rag_doctor.pdf` on [my website](https://sidd-ahuja.github.io)
+**Paper:** [What Makes Agentic RAG Harder to Poison? (PDF)](What_Makes_Agentic_RAG_Harder_to_Poison.pdf)
 
 ## Key results (Natural Questions, 100 targets, Llama 3.1 8B, 95% bootstrap CIs)
 
